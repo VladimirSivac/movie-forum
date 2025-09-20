@@ -1,0 +1,124 @@
+html,
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  background-color: rgb(40, 40, 40);
+  font-family: lucida;
+  font-size: 22px;
+}
+
+.container {
+  margin: 50px;
+  /* max-width: 80%; */
+  height: auto;
+  background-color: #f2caca;
+  border-radius: 20px;
+  padding: 10px 40px 40px 40px;
+}
+
+.title {
+  text-align: center;
+  font-size: 7vh;
+  color: rgb(63, 63, 54);
+}
+
+.subtitle {
+  color: rgb(94, 12, 12);
+  font-style: italic;
+}
+
+input {
+  padding: 8px 12px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 4px rgba(74, 144, 226, 0.5);
+}
+
+ul {
+  list-style: none; /* убираем стандартные маркеры */
+  padding: 0;
+  margin: 0;
+}
+
+li {
+  display: flex;
+  padding: 8px 12px;
+  margin: 6px 0;
+  background: #f2caca;
+  border-radius: 8px;
+  transition: background 0.2s;
+}
+
+li:hover {
+  background: #e5b4b4;
+  cursor: pointer;
+}
+
+.text {
+  padding: 0;
+  margin: 0;
+  display: inline-block;
+}
+
+.favorite {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #ff6b6b;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+.favorite:hover {
+  background: #ff4c4c;
+  transform: scale(1.05);
+}
+
+.row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between; /* текст слева, кнопка справа */
+  align-items: center; /* выравнивание по вертикали */
+  margin: 8px 0;
+}
+
+.user-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5vh;
+}
+
+.link {
+  margin-top: 20px;
+  color: #ff6b6b;
+  font-size: 3vh;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+
+.link:hover {
+  color: #ff4c4c;
+  transform: scale(1.05);
+}
